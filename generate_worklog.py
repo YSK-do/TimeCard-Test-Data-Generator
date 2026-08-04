@@ -220,7 +220,7 @@ def main() -> int:
     except (ValueError, LookupError, OSError) as error:
         parser.error(str(error))
 
-    print(f"{count}仰の勤務データを生成しました: {output}")
+    print(f"{count}件の勤務データを生成しました: {output}")
     return 0
 
 
